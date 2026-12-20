@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://movieghor49.github.io/hd/sitemap.xml
